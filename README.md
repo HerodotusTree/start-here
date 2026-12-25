@@ -33,6 +33,10 @@ People who don't mind using AI — and would rather own theirs.
 
 Nobody is going to chase you here. Read, take what's useful, build your own. When yours starts growing without us, that's the success condition.
 
+## Research
+
+*A counting law with a logarithm on an infinite metric star, and the forced decoupling of its centre* — a research note on eigenvalue counting for the Laplacian on an infinite metric star graph, and the proof that its centre decouples. Published December 25, 2026 (Version 1): https://doi.org/10.5281/zenodo.25623238
+
 ## Status
 
 Honestly: **in active construction.** The framework's architecture is complete and published in pieces; the node software is being built and hardened now. Nothing here is a product, an investment, or a promise of returns. It is a build, in public, by a family in Texas.
